@@ -1,0 +1,12 @@
+# локальные артефакты и заметки
+build/
+*.log
+*.tmp
+*.obj
+*.o
+*.pdb
+*.ilk
+.vs/
+.vscode/
+.idea/
+HANDOFF.md
