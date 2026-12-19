@@ -4,6 +4,8 @@ Internal-чит для **WarEast Warfare** (Unity IL2CPP x64, Windows, DirectX 1
 
 Один самодостаточный exe: внутри в RCDATA 101 вшита `wareast_esp.dll`, exe сам находит `WarEast Warfare.exe`, дожидается `GameAssembly.dll`, распаковывает DLL в `%TEMP%\wareast\v14\<fnv64>\wareast_esp.dll` и инжектит её через `CreateRemoteThread(LoadLibraryW)`.
 
+Готовый билд: `dist\wareast.exe` или [Releases → v14](https://github.com/dolboebzxc000-gif/WarEast/releases/tag/v14) (там же `wareast_esp.dll` и `wareast_loader.exe`).
+
 ---
 
 ## Возможности
